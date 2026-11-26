@@ -1,4 +1,8 @@
-package com.example.activity10.uicontroller.route
+package com.example.activity10.ui.navigation
 
-object DestinasiHome {
+import com.example.activity10.R
+
+object DestinasiHome : DestinasiNavigasi {
+    override val route = "home"
+    override val titleRes = R.string.app_name
 }
